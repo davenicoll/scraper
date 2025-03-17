@@ -1,6 +1,6 @@
 # Scraper
 
-A python scraper than uses public HTTP proxies to make requests, and obfusticates itself using StealthKit.
+A python scraper than uses public HTTP proxies to make requests, and obfuscates itself using StealthKit.
 
 ## Getting started
 
